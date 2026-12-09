@@ -239,3 +239,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : la variable n'existe que dans sa fonction (portée locale).
 
 </details>
+
+## 07 - Fonctions fléchées (15 min)
+
+**Consigne**
+
+1. Ouvre `07-fonctions-flechees/index.html` avec Live Server, ouvre la console (F12), lance la page et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : écris une fonction fléchée `triple` sans accolades, puis une autre avec accolades et `return`.
+3. ÉTAPE 3 : complète `carre`, `estPair`, `mettreEnMajuscules` et `appliquer(valeur, fonction)`, toutes en fonctions fléchées.
+
+**Critère de réussite** : chaque `console.log` de la zone « À toi » affiche la valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Que retourne `x => x * 2` appelée avec `4` ?
+   - a) `8`, le résultat est retourné sans écrire `return`
+   - b) `undefined`, il manque `return`
+   - c) une erreur de syntaxe
+2. Que retourne `(x) => { x * 2 }` appelée avec `4` ?
+   - a) `8`
+   - b) `undefined`
+   - c) une erreur de syntaxe
+3. Qu'est-ce qu'un callback ?
+   - a) une variable globale
+   - b) une fonction qui s'exécute deux fois
+   - c) une fonction passée en argument à une autre fonction
+4. Les parenthèses autour du paramètre d'une fonction fléchée à un seul paramètre sont-elles obligatoires ?
+   - a) oui, toujours
+   - b) non, `x => x * 2` est valide
+   - c) non, elles sont interdites
+
+<details>
+<summary>Réponses</summary>
+
+1. **a** : sans accolades, la valeur de l'expression est retournée automatiquement.
+2. **b** : avec des accolades, il faut écrire `return` soi-même.
+3. **c** : comme dans `addEventListener("click", fonction)` ou `setTimeout(fonction, 1000)`. Tu en verras beaucoup dans le bloc DOM.
+4. **b** : elles deviennent obligatoires à partir de deux paramètres, `(a, b) => a + b`, ou sans paramètre.
+
+</details>
