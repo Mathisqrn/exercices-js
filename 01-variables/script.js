@@ -27,10 +27,12 @@ console.log(age);
 // ============================================================
 function phrase(prenom, age) {
   // À toi : retourne "Bonjour <prenom>, tu as <age> ans." avec un template literal
+  return `Bonjour ${prenom}, tu as ${age} ans.`;
 }
 
 function aireRectangle(largeur, hauteur) {
   // À toi : retourne l'aire du rectangle (largeur fois hauteur)
+  return largeur * hauteur;
 }
 
 console.log(phrase("Mathis", 21)); // attendu : "Bonjour Mathis, tu as 21 ans."

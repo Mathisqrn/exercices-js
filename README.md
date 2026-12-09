@@ -20,13 +20,13 @@ Ce repo a deux buts :
 
 ## Compétences par bloc
 
-| Bloc | Thème | Compétences visées |
-| --- | --- | --- |
-| 0 | Bases du langage | variables, types, comparaisons, conditions, boucles, fonctions, fonctions fléchées, tableaux et objets |
-| 1 | DOM | sélecteurs, événements, modification du DOM, validation de formulaire, repérage et correction d'erreurs |
-| 2 | AJAX | XMLHttpRequest, états 0 à 4, statuts 200/404/500, formats texte, JSON et XML |
-| 3 | fetch | fetch et promesses, async/await, gestion des erreurs |
-| 4 | jQuery et Node.js | jQuery (DOM, événements, AJAX), script Node, serveur `http` |
+| Bloc | Thème             | Compétences visées                                                                                      |
+| ---- | ----------------- | ------------------------------------------------------------------------------------------------------- |
+| 0    | Bases du langage  | variables, types, comparaisons, conditions, boucles, fonctions, fonctions fléchées, tableaux et objets  |
+| 1    | DOM               | sélecteurs, événements, modification du DOM, validation de formulaire, repérage et correction d'erreurs |
+| 2    | AJAX              | XMLHttpRequest, états 0 à 4, statuts 200/404/500, formats texte, JSON et XML                            |
+| 3    | fetch             | fetch et promesses, async/await, gestion des erreurs                                                    |
+| 4    | jQuery et Node.js | jQuery (DOM, événements, AJAX), script Node, serveur `http`                                             |
 
 ## Lancer un exercice
 
@@ -38,29 +38,29 @@ Ce repo a deux buts :
 
 ## Suivi
 
-| N° | Notion | Statut |
-| --- | --- | --- |
-| 01 | Variables, let/const, portée, template literals | À faire |
-| 02 | Types et transtypage | À faire |
-| 03 | Comparaisons == et === | À faire |
-| 04 | Conditions | À faire |
-| 05 | Boucles | À faire |
-| 06 | Fonctions | À faire |
-| 07 | Fonctions fléchées | À faire |
-| 08 | Tableaux et objets | À faire |
-| 09 | Sélecteurs | À faire |
-| 10 | Événements | À faire |
-| 11 | Modifier le DOM | À faire |
-| 12 | Validation de formulaire (regex) | À faire |
-| 13 | Code cassé à réparer | À faire |
-| 14 | XHR sur du texte | À faire |
-| 15 | readyState et status | À faire |
-| 16 | JSON | À faire |
-| 17 | XML | À faire |
-| 18 | fetch | À faire |
-| 19 | async/await et gestion d'erreur | À faire |
-| 20 | jQuery (DOM et événements) | À faire |
-| 21 | jQuery AJAX | À faire |
-| 22 | Script Node et serveur http | À faire |
-| SB1 | Sujet blanc 1 (QCM) | À faire |
-| SB2 | Sujet blanc 2 (exercice codé en temps limité) | À faire |
+| N°  | Notion                                          | Statut  |
+| --- | ----------------------------------------------- | ------- |
+| 01  | Variables, let/const, portée, template literals | Fait    |
+| 02  | Types et transtypage                            | À faire |
+| 03  | Comparaisons == et ===                          | À faire |
+| 04  | Conditions                                      | À faire |
+| 05  | Boucles                                         | À faire |
+| 06  | Fonctions                                       | À faire |
+| 07  | Fonctions fléchées                              | À faire |
+| 08  | Tableaux et objets                              | À faire |
+| 09  | Sélecteurs                                      | À faire |
+| 10  | Événements                                      | À faire |
+| 11  | Modifier le DOM                                 | À faire |
+| 12  | Validation de formulaire (regex)                | À faire |
+| 13  | Code cassé à réparer                            | À faire |
+| 14  | XHR sur du texte                                | À faire |
+| 15  | readyState et status                            | À faire |
+| 16  | JSON                                            | À faire |
+| 17  | XML                                             | À faire |
+| 18  | fetch                                           | À faire |
+| 19  | async/await et gestion d'erreur                 | À faire |
+| 20  | jQuery (DOM et événements)                      | À faire |
+| 21  | jQuery AJAX                                     | À faire |
+| 22  | Script Node et serveur http                     | À faire |
+| SB1 | Sujet blanc 1 (QCM)                             | À faire |
+| SB2 | Sujet blanc 2 (exercice codé en temps limité)   | À faire |

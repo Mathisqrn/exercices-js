@@ -4,7 +4,15 @@ Cette fiche est à remplir au fil des exercices, avec mes propres exemples : une
 
 ## Variables et template literals
 
-Mon modèle :
+## Mon modèle :
+
+```
+let prenom = "Mathis";
+const ville = "Tours";
+console.log(`Je m'appelle ${prenom} et j'habite à ${ville}.`);
+```
+
+let n'existe que dans son bloc, const bloque la réaffectation mais pas le contenu d'un tableau.
 
 ## Types et conversions
 
