@@ -41,7 +41,7 @@ Ce repo a deux buts :
 | N°  | Notion                                          | Statut  |
 | --- | ----------------------------------------------- | ------- |
 | 01  | Variables, let/const, portée, template literals | Fait    |
-| 02  | Types et transtypage                            | À faire |
+| 02  | Types et transtypage                            | Fait    |
 | 03  | Comparaisons == et ===                          | À faire |
 | 04  | Conditions                                      | À faire |
 | 05  | Boucles                                         | À faire |

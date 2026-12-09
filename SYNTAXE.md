@@ -4,9 +4,9 @@ Cette fiche est à remplir au fil des exercices, avec mes propres exemples : une
 
 ## Variables et template literals
 
-## Mon modèle :
+Mon modèle :
 
-```
+```js
 let prenom = "Mathis";
 const ville = "Tours";
 console.log(`Je m'appelle ${prenom} et j'habite à ${ville}.`);
@@ -17,6 +17,17 @@ let n'existe que dans son bloc, const bloque la réaffectation mais pas le conte
 ## Types et conversions
 
 Mon modèle :
+
+```js
+console.log(typeof "Bonjour"); // "string"
+console.log(Number("22")); // 22
+console.log(Array.isArray([1, 2])); // true
+```
+
+Pièges :
+
+- typeof null donne "object" (défaut du langage), et typeof [] aussi.
+- Number("xyz") donne NaN, pas une erreur.
 
 ## Comparaisons
 

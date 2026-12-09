@@ -5,10 +5,17 @@ console.log(typeof 42);
 console.log(typeof "texte");
 console.log(typeof true);
 console.log(typeof undefined);
+console.log(typeof null);
+console.log(typeof []);
+console.log(typeof {});
 console.log("5" + 3);
 console.log("5" * 3);
 console.log(Number("12") + 1);
 console.log(String(12) + "!");
+console.log(Number("abc"));
+console.log(Number(""));
+console.log(Array.isArray([]));
+console.log(Array.isArray("abc"));
 
 // ============================================================
 // ÉTAPE 2 : modifie l'exemple ci-dessus.
@@ -24,10 +31,18 @@ console.log(String(12) + "!");
 // ============================================================
 function typeDe(valeur) {
   // À toi : retourne "null" pour null, "array" pour un tableau, sinon le résultat de typeof
+  if (valeur === null) {
+    return "null";
+  } else if (Array.isArray(valeur)) {
+    return "array";
+  } else {
+    return typeof valeur;
+  }
 }
 
 function enNombre(texte) {
   // À toi : convertit le texte en nombre et le retourne
+  return Number(texte);
 }
 
 console.log(typeDe(42)); // attendu : "number"
