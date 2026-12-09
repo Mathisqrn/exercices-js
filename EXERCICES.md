@@ -5,3 +5,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 **Comment lire `attendu`.** Dans la zone « À toi » de chaque `script.js`, chaque `console.log` est suivi d'un commentaire `// attendu : ...`. La valeur y est écrite comme en JavaScript : les textes entre guillemets, les tableaux entre crochets. La console du navigateur affiche les textes sans guillemets, et ajoute la taille devant un tableau, par exemple `(3) ['Léa', 'Tom', 'Ines']`. C'est normal.
 
 <!-- Les sections d'exercices sont ajoutées ci-dessous -->
+
+## 01 - Variables, let/const, portée, template literals (10 min)
+
+**Consigne**
+
+1. Ouvre `01-variables/index.html` avec Live Server, ouvre la console (F12), lance la page et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : modifie l'exemple (change les valeurs, ajoute une variable, provoque l'erreur de `const`).
+3. ÉTAPE 3 : complète `phrase(prenom, age)` avec un template literal et `aireRectangle(largeur, hauteur)`.
+
+**Critère de réussite** : chaque `console.log` de la zone « À toi » affiche la valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Que se passe-t-il quand on réassigne une variable déclarée avec `const` ?
+   - a) la valeur change normalement
+   - b) une `TypeError` est levée
+   - c) la valeur est ignorée sans erreur
+2. Après `{ let x = 1; }`, que donne `console.log(x)` en dehors du bloc ?
+   - a) `1`
+   - b) `undefined`
+   - c) une `ReferenceError`
+3. Quelle écriture insère la variable `prenom` dans une chaîne ?
+   - a) `"Bonjour ${prenom}"`
+   - b) `` `Bonjour ${prenom}` ``
+   - c) `'Bonjour {prenom}'`
+4. Que fait `const tab = []; tab.push(1);` ?
+   - a) ça fonctionne : `const` interdit de réaffecter la variable, pas de modifier son contenu
+   - b) une `TypeError`
+   - c) ça ne fonctionne qu'avec `let`
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : `const` interdit la réaffectation, JavaScript lève une `TypeError`.
+2. **c** : une variable `let` n'existe que dans son bloc.
+3. **b** : les backticks avec `${...}` (template literal). Entre guillemets, le texte reste tel quel.
+4. **a** : `tab` pointe toujours vers le même tableau, seul son contenu change.
+
+</details>
