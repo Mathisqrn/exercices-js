@@ -278,3 +278,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : elles deviennent obligatoires à partir de deux paramètres, `(a, b) => a + b`, ou sans paramètre.
 
 </details>
+
+## 08 - Tableaux et objets (20 min)
+
+**Consigne**
+
+1. Ouvre `08-tableaux-objets/index.html` avec Live Server, ouvre la console (F12), lance la page et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : ajoute un `map` qui calcule le carré de chaque nombre, une propriété `ville` à `personne`, et compare `map` et `push`.
+3. ÉTAPE 3 : complète `noms`, `majeurs`, `totalAges`, `trouver` et `resume`, sans modifier le tableau reçu.
+
+**Critère de réussite** : chaque `console.log` de la zone « À toi » affiche la valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Quelle méthode retourne toujours un tableau de la même taille que l'original ?
+   - a) `filter`
+   - b) `map`
+   - c) `find`
+2. Que retourne `[1, 2, 3].find(n => n > 5)` ?
+   - a) `undefined`
+   - b) `[]`
+   - c) `-1`
+3. Que donnent `personne.nom` et `personne["nom"]` ?
+   - a) seul le premier fonctionne
+   - b) le même résultat
+   - c) seul le second fonctionne
+4. Quelle méthode modifie le tableau d'origine ?
+   - a) `map`
+   - b) `filter`
+   - c) `push`
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : `map` transforme chaque élément, `filter` peut en retirer.
+2. **a** : `find` renvoie `undefined` quand rien ne correspond (`findIndex` renvoie `-1`).
+3. **b** : les deux écritures sont équivalentes. Les crochets servent quand le nom de la propriété est dans une variable.
+4. **c** : `push` modifie le tableau, `map` et `filter` en créent un nouveau.
+
+</details>
