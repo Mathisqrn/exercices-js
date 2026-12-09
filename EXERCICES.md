@@ -44,3 +44,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **a** : `tab` pointe toujours vers le même tableau, seul son contenu change.
 
 </details>
+
+## 02 - Types et transtypage (10 min)
+
+**Consigne**
+
+1. Ouvre `02-types/index.html` avec Live Server, ouvre la console (F12), lance la page et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : essaie `typeof` sur d'autres valeurs (`null`, `[]`, `{}`) et des conversions (`Number("abc")`).
+3. ÉTAPE 3 : complète `typeDe(valeur)` et `enNombre(texte)`.
+
+**Critère de réussite** : chaque `console.log` de la zone « À toi » affiche la valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Que donne `typeof null` ?
+   - a) `"null"`
+   - b) `"object"`
+   - c) `"undefined"`
+2. Que vaut `"5" + 3` ?
+   - a) `"53"`
+   - b) `8`
+   - c) `NaN`
+3. Comment savoir si une valeur est un tableau ?
+   - a) `typeof valeur === "array"`
+   - b) `valeur === Array`
+   - c) `Array.isArray(valeur)`
+4. Que donne `Number("abc")` ?
+   - a) `0`
+   - b) `NaN`
+   - c) une erreur
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : c'est un défaut historique du langage, `null` est de type `"object"`.
+2. **a** : avec une chaîne, `+` concatène, le nombre est converti en texte.
+3. **c** : `typeof []` donne aussi `"object"`, d'où `Array.isArray`.
+4. **b** : la conversion échoue sans erreur et renvoie `NaN`.
+
+</details>
