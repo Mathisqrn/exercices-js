@@ -161,3 +161,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : `||` renvoie le premier opérande vrai, et `0` est faux.
 
 </details>
+
+## 05 - Boucles (15 min)
+
+**Consigne**
+
+1. Ouvre `05-boucles/index.html` avec Live Server, ouvre la console (F12), lance la page et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : change le nombre de tours du `for` et ajoute une boucle `for...of` sur les lettres de `"abc"`.
+3. ÉTAPE 3 : complète `somme(n)`, `table(n)` et `compterVoyelles(texte)`.
+
+**Critère de réussite** : chaque `console.log` de la zone « À toi » affiche la valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Que reçoit `x` à chaque tour de `for (const x in ["a", "b"])` ?
+   - a) `0` puis `1` (des nombres)
+   - b) `"a"` puis `"b"`
+   - c) `"0"` puis `"1"` (des chaînes)
+2. Que se passe-t-il avec `while (i < 3) { ... }` si on ne modifie jamais `i` dans la boucle ?
+   - a) elle s'arrête après 3 tours
+   - b) elle ne s'arrête jamais
+   - c) elle ne s'exécute pas
+3. Quelle est la différence entre `break` et `continue` ?
+   - a) `break` sort de la boucle, `continue` passe au tour suivant
+   - b) `break` passe au tour suivant, `continue` sort de la boucle
+   - c) il n'y en a pas
+4. Combien de tours fait `for (let i = 0; i < 3; i++)` ?
+   - a) 2
+   - b) 3
+   - c) 4
+
+<details>
+<summary>Réponses</summary>
+
+1. **c** : `for...in` parcourt les indices (des chaînes). Pour les valeurs, on utilise `for...of`.
+2. **b** : c'est une boucle infinie, la condition reste toujours vraie.
+3. **a** : `break` arrête toute la boucle, `continue` saute juste la fin du tour en cours.
+4. **b** : `i` vaut 0, 1 puis 2, et la boucle s'arrête quand `i` atteint 3.
+
+</details>
