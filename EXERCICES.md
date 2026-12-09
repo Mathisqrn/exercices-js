@@ -122,3 +122,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : ce sont les six valeurs fausses. `[]` et `"0"` sont des valeurs vraies.
 
 </details>
+
+## 04 - Conditions (15 min)
+
+**Consigne**
+
+1. Ouvre `04-conditions/index.html` avec Live Server, ouvre la console (F12), lance la page et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : change la température pour voir chaque branche du `if`, puis ajoute une branche `"glacial"`.
+3. ÉTAPE 3 : complète `categorieAge(age)` et `jourDeLaSemaine(n)` (avec un `switch`).
+
+**Critère de réussite** : chaque `console.log` de la zone « À toi » affiche la valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Dans une suite `if / else if / else`, que se passe-t-il si plusieurs conditions sont vraies ?
+   - a) toutes les branches vraies s'exécutent
+   - b) seule la première branche vraie s'exécute
+   - c) seule la dernière branche vraie s'exécute
+2. Que se passe-t-il à la fin d'un `case` de `switch` écrit sans `break` ?
+   - a) l'exécution continue dans le `case` suivant
+   - b) le `switch` s'arrête toujours
+   - c) une erreur est levée
+3. Que vaut `15 >= 18 ? "adulte" : "mineur"` ?
+   - a) `"adulte"`
+   - b) `true`
+   - c) `"mineur"`
+4. Que vaut `0 || "x"` ?
+   - a) `0`
+   - b) `"x"`
+   - c) `true`
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : dès qu'une condition est vraie, les suivantes ne sont plus testées. L'ordre des conditions compte.
+2. **a** : c'est le « fall through », d'où l'importance du `break`.
+3. **c** : le ternaire `condition ? a : b` renvoie `a` si la condition est vraie, sinon `b`.
+4. **b** : `||` renvoie le premier opérande vrai, et `0` est faux.
+
+</details>
