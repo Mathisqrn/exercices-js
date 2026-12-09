@@ -83,3 +83,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : la conversion échoue sans erreur et renvoie `NaN`.
 
 </details>
+
+## 03 - Comparaisons == et === (10 min)
+
+**Consigne**
+
+1. Ouvre `03-comparaisons/index.html` avec Live Server, ouvre la console (F12), lance la page et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : devine le résultat de quelques comparaisons surprenantes (`"1" == 1`, `NaN == NaN`, `[] == false`), puis vérifie dans la console.
+3. ÉTAPE 3 : complète `sontEgaux(a, b)`, `filtrerFalsy(liste)` et `valeurAbsente(v)`.
+
+**Critère de réussite** : chaque `console.log` de la zone « À toi » affiche la valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Que donnent `0 == ""` et `0 === ""` ?
+   - a) `true` et `true`
+   - b) `true` et `false`
+   - c) `false` et `false`
+2. Que donnent `null == undefined` et `null === undefined` ?
+   - a) `false` et `false`
+   - b) `true` et `true`
+   - c) `true` et `false`
+3. Que donne `NaN === NaN` ?
+   - a) `false`, on teste avec `Number.isNaN`
+   - b) `true`
+   - c) une erreur
+4. Quelle liste contient uniquement des valeurs fausses ?
+   - a) `[]`, `""`, `null`
+   - b) `false`, `0`, `""`, `null`, `undefined`, `NaN`
+   - c) `"0"`, `0`, `false`
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : `==` convertit les types avant de comparer, `===` non. Pense à utiliser `===` par défaut.
+2. **c** : `==` considère `null` et `undefined` comme égaux, pas `===`.
+3. **a** : `NaN` n'est égal à rien, pas même à lui-même.
+4. **b** : ce sont les six valeurs fausses. `[]` et `"0"` sont des valeurs vraies.
+
+</details>
