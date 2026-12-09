@@ -200,3 +200,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : `i` vaut 0, 1 puis 2, et la boucle s'arrête quand `i` atteint 3.
 
 </details>
+
+## 06 - Fonctions (15 min)
+
+**Consigne**
+
+1. Ouvre `06-fonctions/index.html` avec Live Server, ouvre la console (F12), lance la page et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : écris une fonction `triple` sur le modèle de `doubler` et explique pourquoi `bonjour` affiche aussi `undefined`.
+3. ÉTAPE 3 : complète `moyenne(notes)`, `maxDe(a, b, c)` (sans `Math.max`) et `saluer(nom)` (avec un paramètre par défaut).
+
+**Critère de réussite** : chaque `console.log` de la zone « À toi » affiche la valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Peut-on appeler `f()` avant la ligne `function f() { ... }` ?
+   - a) non, c'est une `ReferenceError`
+   - b) oui, les déclarations de fonction sont remontées
+   - c) oui, mais seulement si `f` est déclarée avec `const`
+2. Que retourne une fonction qui n'a pas de `return` ?
+   - a) `undefined`
+   - b) `null`
+   - c) `0`
+3. Comment écrit-on un paramètre avec une valeur par défaut ?
+   - a) `function f(x == 1)`
+   - b) `function f(x := 1)`
+   - c) `function f(x = 1)`
+4. Une variable déclarée avec `let` dans une fonction est-elle utilisable en dehors de cette fonction ?
+   - a) oui, partout dans le fichier
+   - b) non, une `ReferenceError` est levée
+   - c) oui, mais seulement si elle est déclarée avec `const`
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : une déclaration `function f() {}` est remontée. Une fonction rangée dans une `const` ne peut pas être appelée avant sa ligne (`ReferenceError`).
+2. **a** : sans `return`, le résultat est `undefined`.
+3. **c** : on écrit `= valeur` dans la liste des paramètres.
+4. **b** : la variable n'existe que dans sa fonction (portée locale).
+
+</details>
