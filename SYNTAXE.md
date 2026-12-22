@@ -54,6 +54,35 @@ Pièges :
 
 Mon modèle :
 
+```js
+if (note >= 16) {
+  console.log("très bien");
+} else if (note >= 10) {
+  console.log("admis");
+} else {
+  console.log("refusé");
+}
+
+switch (jour) {
+  case 1:
+    return "lundi";
+  case 2:
+    return "mardi";
+  default:
+    return "inconnu";
+}
+
+console.log(note >= 10 ? "admis" : "refusé");
+console.log(0 || "x"); // "x" : || renvoie la première valeur vraie
+```
+
+Pièges :
+
+- Dans un if / else if / else, seule la première branche vraie s'exécute : l'ordre des conditions compte.
+- Dans un switch, chaque case finit par return ou break, sinon l'exécution continue dans le case suivant.
+- Pour savoir si une valeur est un nombre, utilise typeof valeur === "number". isNaN convertit d'abord le texte en nombre.
+- Dans une fonction, return renvoie la valeur : console.log affiche seulement, et la fonction renvoie undefined.
+
 ## Boucles (for, while, for...of)
 
 Mon modèle :
