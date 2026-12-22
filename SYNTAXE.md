@@ -87,6 +87,40 @@ Pièges :
 
 Mon modèle :
 
+```js
+// for : je connais le nombre de tours
+let total = 0;
+for (let i = 1; i <= 5; i++) {
+  total = total + i;
+}
+console.log(total); // 15
+
+// while : je répète tant que la condition est vraie
+let n = 3;
+while (n > 0) {
+  n--;
+}
+
+// for...of : je parcours les valeurs
+for (const lettre of "abc") {
+  console.log(lettre);
+}
+
+// remplir un tableau pendant la boucle
+const multiples = [];
+for (let i = 1; i <= 10; i++) {
+  multiples.push(i * 3);
+}
+```
+
+Pièges :
+
+- Déclare la variable du total (let total = 0) avant la boucle : dans la boucle, elle disparaît à la fin de chaque tour.
+- Mets return après la boucle, pas dedans : un return dans la boucle arrête la fonction dès le premier tour.
+- for...in donne les indices (des chaînes "0", "1"), for...of donne les valeurs.
+- break sort de la boucle, continue passe au tour suivant.
+- Un while sans modification de la condition ne s'arrête jamais.
+
 ## Fonctions
 
 Mon modèle :

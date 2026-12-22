@@ -44,7 +44,7 @@ Ce repo a deux buts :
 | 02  | Types et transtypage                            | Fait    |
 | 03  | Comparaisons == et ===                          | Fait    |
 | 04  | Conditions                                      | Fait    |
-| 05  | Boucles                                         | À faire |
+| 05  | Boucles                                         | Fait    |
 | 06  | Fonctions                                       | À faire |
 | 07  | Fonctions fléchées                              | À faire |
 | 08  | Tableaux et objets                              | À faire |
