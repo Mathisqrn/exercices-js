@@ -42,7 +42,7 @@ Ce repo a deux buts :
 | --- | ----------------------------------------------- | ------- |
 | 01  | Variables, let/const, portée, template literals | Fait    |
 | 02  | Types et transtypage                            | Fait    |
-| 03  | Comparaisons == et ===                          | À faire |
+| 03  | Comparaisons == et ===                          | Fait    |
 | 04  | Conditions                                      | À faire |
 | 05  | Boucles                                         | À faire |
 | 06  | Fonctions                                       | À faire |

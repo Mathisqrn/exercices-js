@@ -33,6 +33,23 @@ Pièges :
 
 Mon modèle :
 
+```js
+console.log(5 === "5"); // false : === ne convertit pas les types
+console.log(5 == "5"); // true : == convertit avant de comparer
+console.log(null === undefined); // false
+console.log(Number.isNaN(NaN)); // true
+if (!valeur) {
+  // vrai si valeur est fausse
+}
+```
+
+Pièges :
+
+- Écris toujours === sauf besoin précis.
+- NaN n'est égal à rien, même pas à lui-même : NaN === NaN donne false. On teste avec Number.isNaN.
+- Les 6 valeurs fausses : false, 0, "", null, undefined, NaN. Tout le reste est vrai, y compris "0" et [].
+- null == undefined donne true, mais null === undefined donne false.
+
 ## Conditions (if, switch, ternaire)
 
 Mon modèle :
