@@ -47,7 +47,7 @@ Ce repo a deux buts :
 | 05  | Boucles                                         | Fait    |
 | 06  | Fonctions                                       | Fait    |
 | 07  | Fonctions fléchées                              | Fait    |
-| 08  | Tableaux et objets                              | À faire |
+| 08  | Tableaux et objets                              | Fait    |
 | 09  | Sélecteurs                                      | À faire |
 | 10  | Événements                                      | À faire |
 | 11  | Modifier le DOM                                 | À faire |
