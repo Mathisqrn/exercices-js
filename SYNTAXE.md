@@ -153,6 +153,23 @@ Pièges :
 
 Mon modèle :
 
+```js
+const carre = (x) => x ** 2; // sans accolades : renvoi automatique
+
+const direBonjour = (nom) => {
+  return `Bonjour ${nom}`; // avec accolades : return obligatoire
+};
+
+const appliquer = (valeur, fonction) => fonction(valeur);
+console.log(appliquer(3, carre)); // 9
+```
+
+Pièges :
+
+- Avec des accolades et sans return, on obtient undefined.
+- Un callback se passe sans parenthèses : carre, pas carre().
+- n % 2 === 0 donne déjà true ou false, pas besoin de if.
+
 ## Tableaux et objets (map, filter, find)
 
 Mon modèle :

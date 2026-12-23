@@ -45,8 +45,8 @@ Ce repo a deux buts :
 | 03  | Comparaisons == et ===                          | Fait    |
 | 04  | Conditions                                      | Fait    |
 | 05  | Boucles                                         | Fait    |
-| 06  | Fonctions                                       | À faire |
-| 07  | Fonctions fléchées                              | À faire |
+| 06  | Fonctions                                       | Fait    |
+| 07  | Fonctions fléchées                              | Fait    |
 | 08  | Tableaux et objets                              | À faire |
 | 09  | Sélecteurs                                      | À faire |
 | 10  | Événements                                      | À faire |

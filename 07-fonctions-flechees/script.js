@@ -16,6 +16,14 @@ console.log(direBonjour("Léa"));
 // 2. Écris une autre fonction fléchée AVEC accolades et return.
 // 3. Retire le mot return de direBonjour : que s'affiche-t-il ? Remets-le.
 // ============================================================
+const tripler = (x) => x * 3;
+const quadripler = (x) => {
+  return x * 4;
+};
+
+console.log(tripler(4));
+console.log(quadripler(4));
+// 3. si on enlève le return ça renvoie undefined.
 
 // ============================================================
 // ÉTAPE 3 : À toi.
@@ -24,18 +32,26 @@ console.log(direBonjour("Léa"));
 // ============================================================
 const carre = (x) => {
   // À toi : retourne x au carré
+  return x ** 2;
 };
 
 const estPair = (n) => {
   // À toi : retourne true si n est pair, sinon false
+  if (n % 2 === 0) {
+    return true;
+  } else {
+    return false;
+  }
 };
 
 const mettreEnMajuscules = (texte) => {
   // À toi : retourne le texte en majuscules
+  return texte.toUpperCase();
 };
 
 const appliquer = (valeur, fonction) => {
   // À toi : appelle fonction avec valeur et retourne le résultat (c'est un callback)
+  return fonction(valeur);
 };
 
 console.log(carre(5)); // attendu : 25
