@@ -173,3 +173,27 @@ Pièges :
 ## Tableaux et objets (map, filter, find)
 
 Mon modèle :
+
+```js
+const personnes = [
+  { nom: "Léa", age: 17 },
+  { nom: "Tom", age: 25 },
+];
+
+personnes.map((p) => p.nom); // ["Léa", "Tom"] : transforme chaque élément
+personnes.filter((p) => p.age >= 18); // garde certains éléments
+personnes.find((p) => p.nom === "Tom"); // le premier qui correspond, sinon undefined
+
+let total = 0;
+for (const p of personnes) {
+  total = total + p.age;
+}
+
+console.log(personnes[0].nom); // "Léa"
+```
+
+Pièges :
+
+- push modifie le tableau, map et filter en créent un nouveau.
+- personne (un élément) et personnes (le tableau) ne diffèrent que d'un s.
+- personne.nom et personne["nom"] donnent le même résultat.
