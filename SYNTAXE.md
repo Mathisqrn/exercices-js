@@ -125,6 +125,30 @@ Pièges :
 
 Mon modèle :
 
+## Fonctions
+
+Mon modèle :
+
+```js
+function additionner(a, b) {
+  return a + b;
+}
+console.log(additionner(2, 3)); // 5
+
+function saluer(nom = "inconnu") {
+  return `Bonjour ${nom}`;
+}
+console.log(saluer()); // "Bonjour inconnu"
+```
+
+Pièges :
+
+- Sans return, la fonction renvoie undefined. console.log affiche, mais ne renvoie rien.
+- = affecte, === compare.
+- Le paramètre par défaut s'écrit entre les parenthèses : nom = "inconnu".
+- Une variable let déclarée dans une fonction n'existe pas en dehors.
+- Avec des nombres égaux, > ne suffit pas toujours : penser à >=.
+
 ## Fonctions fléchées
 
 Mon modèle :
