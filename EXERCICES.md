@@ -473,3 +473,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : il faut aussi un seul élément racine.
 
 </details>
+
+## 18 - fetch (20 min)
+
+**Consigne**
+
+1. Ouvre `18-fetch/index.html` avec Live Server, ouvre la console (F12), lance la page et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : lis une autre donnée, demande un fichier absent, puis retire un `return`.
+3. ÉTAPE 3 : complète `lireTexte`, `lireTemperature` et `existe`.
+
+**Critère de réussite** : chaque `console.log` de la zone « À toi » affiche la valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Que renvoie `fetch` ?
+   - a) le texte de la page
+   - b) une promesse
+   - c) un objet XMLHttpRequest
+2. Que renvoie `reponse.json()` ?
+   - a) un texte
+   - b) un objet, tout de suite
+   - c) une promesse
+3. Que fait `fetch` avec un statut 404 ?
+   - a) la promesse est tenue et ok vaut false
+   - b) la promesse est rejetée
+   - c) la page s'arrête
+4. Quelle méthode HTTP `fetch(url)` utilise-t-il par défaut ?
+   - a) POST
+   - b) GET
+   - c) PUT
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : la valeur arrive plus tard, dans le `then`.
+2. **c** : il faut donc un deuxième `then` pour lire les données.
+3. **a** : `fetch` n'échoue seul que si la requête n'aboutit pas, par exemple sans réseau.
+4. **b** : pour envoyer des données : `fetch(url, { method: "POST", body: ... })`.
+
+</details>
