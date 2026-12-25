@@ -317,3 +317,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **c** : `push` modifie le tableau, `map` et `filter` en créent un nouveau.
 
 </details>
+
+## 14 - XHR sur du texte (20 min)
+
+**Consigne**
+
+1. Ouvre `14-xhr-texte/index.html` avec Live Server, ouvre la console (F12), lance la page et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : change le fichier texte, puis observe l'ordre des messages.
+3. ÉTAPE 3 : complète `charger`, `compterLignes` et `afficher`. Si rien ne s'affiche, commence par `charger`.
+
+**Critère de réussite** : chaque `console.log` de la zone « À toi » affiche la valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Que veut dire « asynchrone » ?
+   - a) la page attend la réponse
+   - b) le code continue sans attendre la réponse
+   - c) la requête est plus rapide
+2. Quelle méthode envoie vraiment la requête ?
+   - a) open
+   - b) onload
+   - c) send
+3. Où lit-on le texte reçu ?
+   - a) responseText
+   - b) innerHTML
+   - c) status
+4. Pourquoi utiliser Live Server ?
+   - a) pour colorer le code
+   - b) pour servir les fichiers en HTTP
+   - c) pour installer AJAX
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : la fonction `onload` est appelée plus tard, quand la réponse est là.
+2. **c** : `open` prépare la requête, `send` l'envoie.
+3. **a** : `responseText` contient la réponse sous forme de chaîne.
+4. **b** : ouverte en double-clic (`file://`), la page n'a pas le droit de charger les autres fichiers.
+
+</details>
