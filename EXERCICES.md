@@ -512,3 +512,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : pour envoyer des données : `fetch(url, { method: "POST", body: ... })`.
 
 </details>
+
+## 19 - async/await et gestion d'erreur (25 min)
+
+**Consigne**
+
+1. Ouvre `19-async-await/index.html` avec Live Server, ouvre la console (F12), lance la page et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : fais disparaître l'erreur, puis retire un `await` pour voir ce qui change.
+3. ÉTAPE 3 : complète `chargerJson`, `nomOuInconnu` et `totalPoints`.
+
+**Critère de réussite** : chaque `console.log` de la zone « À toi » affiche la valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Que renvoie toujours une fonction `async` ?
+   - a) un texte
+   - b) une promesse
+   - c) undefined
+2. Où peut-on écrire `await` dans un script classique ?
+   - a) partout
+   - b) dans une boucle seulement
+   - c) dans une fonction async
+3. Que fait `catch` ?
+   - a) traite l'erreur lancée dans le try
+   - b) répète la requête
+   - c) ignore le code
+4. Quand le bloc `finally` s'exécute-t-il ?
+   - a) en cas d'erreur seulement
+   - b) dans tous les cas
+   - c) en cas de succès seulement
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : même avec `return 5`, l'appel donne une promesse qui contient 5.
+2. **c** : dans un module, il est aussi permis au premier niveau.
+3. **a** : une promesse attendue avec `await` et rejetée arrive aussi dans `catch`.
+4. **b** : pratique pour cacher un message de chargement.
+
+</details>
