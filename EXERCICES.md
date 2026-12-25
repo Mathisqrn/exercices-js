@@ -590,3 +590,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : les scripts s'exécutent dans l'ordre. On obtiendrait `$ is not defined`.
 
 </details>
+
+## 21 - jQuery AJAX (20 min)
+
+**Consigne**
+
+1. Ouvre `21-jquery-ajax/index.html` avec Live Server, ouvre la console (F12), lance la page et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : provoque un échec, ajoute `always`, puis utilise `$.getJSON`.
+3. ÉTAPE 3 : complète `titresApres` et `afficherFilms`. Le bloc de vérification est déjà écrit.
+
+**Critère de réussite** : chaque `console.log` de la zone « À toi » affiche la valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Quelle fonction est appelée si la requête réussit ?
+   - a) fail
+   - b) done
+   - c) always
+2. Que fait `$.getJSON` ?
+   - a) envoie un formulaire
+   - b) crée un fichier
+   - c) charge du JSON déjà converti en JavaScript
+3. Que fait l'option `method: "POST"` ?
+   - a) elle envoie la requête en POST
+   - b) elle charge du texte
+   - c) elle attend dix secondes
+4. jQuery est-il obligatoire pour faire de l'AJAX ?
+   - a) oui
+   - b) non, fetch et XMLHttpRequest existent dans le navigateur
+   - c) seulement avec du JSON
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : `always` est appelée dans tous les cas.
+2. **c** : pas besoin de `JSON.parse`.
+3. **a** : les données à envoyer vont dans l'option `data`.
+4. **b** : jQuery propose une écriture plus courte, mais c'est une bibliothèque à charger.
+
+</details>
