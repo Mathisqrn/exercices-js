@@ -36,6 +36,8 @@ Ce repo a deux buts :
 4. Dans le navigateur, ouvrir la console avec F12 (onglet Console).
 5. Modifier `script.js`, enregistrer : la page se recharge toute seule.
 
+L'exercice 22 se lance dans un terminal, avec `node script.js` puis `node serveur.js`.
+
 ## Suivi
 
 | N°  | Notion                                          | Statut  |

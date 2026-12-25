@@ -629,3 +629,50 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : jQuery propose une écriture plus courte, mais c'est une bibliothèque à charger.
 
 </details>
+
+## 22 - Script Node et serveur http (30 min)
+
+**Consigne**
+
+1. Ouvre un terminal dans `22-node-http`, lance `node script.js` et lis le code de l'ÉTAPE 1 de `script.js`.
+2. ÉTAPE 2 : passe des arguments au script, change le fichier texte, puis essaie `document` pour voir l'erreur.
+3. ÉTAPE 3 : complète `lireGares` et `chercher` dans `script.js`, puis les trois réponses de `serveur.js`.
+
+**Critère de réussite** : chaque `console.log` de `script.js` affiche la valeur indiquée après `attendu`, et `serveur.js` répond ainsi :
+
+| Adresse | Statut | Réponse |
+| ------- | ------ | ------- |
+| `/` | 200 | `Accueil` |
+| `/bonjour?nom=Tom` | 200 | `Bonjour Tom` |
+| `/bonjour` | 200 | `Bonjour inconnu` |
+| `/api/gares` | 200 | un tableau JSON de 4 gares |
+| `/autre` | 404 | `Page introuvable` |
+
+**Questions de cours**
+
+1. Où s'exécute un script Node ?
+   - a) dans le navigateur
+   - b) sur la machine ou le serveur, sans navigateur
+   - c) dans la base de données
+2. Que fait `require("node:http")` ?
+   - a) ouvre un site
+   - b) installe un paquet
+   - c) charge un module fourni avec Node
+3. Que fait `reponse.end(...)` ?
+   - a) termine et envoie la réponse
+   - b) arrête le serveur
+   - c) ferme le navigateur
+4. Que faut-il faire après avoir modifié `serveur.js` ?
+   - a) vider le cache
+   - b) relancer le serveur
+   - c) rien
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : il n'y a donc ni `document` ni `window`.
+2. **c** : `http` permet de créer un serveur sans rien installer.
+3. **a** : sans `end`, le navigateur attend sans fin.
+4. **b** : on l'arrête avec Ctrl + C, puis on relance `node serveur.js`.
+
+</details>
