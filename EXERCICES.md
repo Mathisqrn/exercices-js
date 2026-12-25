@@ -434,3 +434,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : cela évite d'exécuter du code injecté dans les données.
 
 </details>
+
+## 17 - XML (20 min)
+
+**Consigne**
+
+1. Ouvre `17-xml/index.html` avec Live Server, ouvre la console (F12), lance la page et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : lis une autre recette, puis casse et répare le fichier XML. Remets ensuite les trois recettes de départ.
+3. ÉTAPE 3 : complète `noms`, `dureeTotale` et `niveauDe`.
+
+**Critère de réussite** : chaque `console.log` de la zone « À toi » affiche la valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Quelle propriété donne le document XML reçu ?
+   - a) responseText
+   - b) responseXML
+   - c) responseJSON
+2. Comment lire l'attribut `niveau` ?
+   - a) element.niveau
+   - b) element.textContent
+   - c) element.getAttribute("niveau")
+3. Que renvoie `getElementsByTagName` ?
+   - a) une collection d'éléments
+   - b) un seul élément
+   - c) un texte
+4. Quelle règle s'applique au XML ?
+   - a) les balises sont facultatives
+   - b) chaque balise ouverte doit être fermée
+   - c) les clés sont entre guillemets
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : on peut ensuite le parcourir comme le DOM.
+2. **c** : `textContent` lit le texte placé entre les balises.
+3. **a** : même avec un seul résultat, il faut prendre la case `[0]`.
+4. **b** : il faut aussi un seul élément racine.
+
+</details>

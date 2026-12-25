@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<recettes>
+  <recette niveau="facile">
+    <nom>Crêpes</nom>
+    <duree>20</duree>
+  </recette>
+  <recette niveau="facile">
+    <nom>Soupe</nom>
+    <duree>30</duree>
+  </recette>
+  <recette niveau="moyen">
+    <nom>Tarte</nom>
+    <duree>45</duree>
+  </recette>
+</recettes>
