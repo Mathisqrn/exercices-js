@@ -551,3 +551,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : pratique pour cacher un message de chargement.
 
 </details>
+
+## 20 - jQuery (DOM et événements) (25 min)
+
+**Consigne**
+
+1. Ouvre `20-jquery-dom/index.html` avec Live Server, ouvre la console (F12), lance la page et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : change le style, l'effet au clic, puis compare avec JavaScript.
+3. ÉTAPE 3 : complète les trois fonctions et les deux événements.
+
+**Critère de réussite** : chaque `console.log` affiche la valeur indiquée après `attendu`. Dans la page, le bouton ajoute une tâche et vide le champ, et un clic barre ou débarre n'importe quelle tâche, même une nouvelle.
+
+**Questions de cours**
+
+1. Que fait `$("#menu")` ?
+   - a) crée un élément
+   - b) sélectionne l'élément qui a l'id menu
+   - c) sélectionne la classe menu
+2. Que fait `.text("Salut")` ?
+   - a) lit le texte
+   - b) ajoute une classe
+   - c) remplace le texte
+3. Comment réagir à un clic ?
+   - a) .on("click", fonction)
+   - b) .click = fonction
+   - c) .event("click")
+4. Pourquoi charger jQuery avant `script.js` ?
+   - a) c'est plus joli
+   - b) sinon $ n'existe pas encore
+   - c) cela n'a pas d'importance
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : le sélecteur s'écrit comme en CSS : `#` pour un id, `.` pour une classe.
+2. **c** : sans argument, `.text()` lit le texte.
+3. **a** : `on` accepte aussi `submit`, `input` et les autres événements.
+4. **b** : les scripts s'exécutent dans l'ordre. On obtiendrait `$ is not defined`.
+
+</details>
