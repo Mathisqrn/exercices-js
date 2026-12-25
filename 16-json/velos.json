@@ -1,0 +1,5 @@
+[
+  { "nom": "Mistral", "prix": 250 },
+  { "nom": "Orage", "prix": 480 },
+  { "nom": "Brume", "prix": 300 }
+]

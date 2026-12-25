@@ -395,3 +395,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : la requête doit être terminée et réussie.
 
 </details>
+
+## 16 - JSON (20 min)
+
+**Consigne**
+
+1. Ouvre `16-json/index.html` avec Live Server, ouvre la console (F12), lance la page et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : ajoute un vélo, puis provoque une erreur de format. Remets ensuite les trois vélos de départ.
+3. ÉTAPE 3 : complète `chargerJson`, `nomsMoinsChers` et `afficherListe`.
+
+**Critère de réussite** : chaque `console.log` de la zone « À toi » affiche la valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Que fait `JSON.parse` ?
+   - a) transforme un objet en texte
+   - b) transforme un texte JSON en valeur JavaScript
+   - c) charge un fichier
+2. Quelle ligne est du JSON valide ?
+   - a) { nom: "Léa" }
+   - b) { 'nom': 'Léa' }
+   - c) { "nom": "Léa" }
+3. Que se passe-t-il si le texte n'est pas du JSON valide ?
+   - a) JSON.parse lance une erreur
+   - b) on obtient null
+   - c) on obtient un tableau vide
+4. Pourquoi préférer `textContent` à `innerHTML` pour afficher une donnée reçue ?
+   - a) c'est plus court
+   - b) les balises reçues ne sont pas interprétées
+   - c) le texte est en gras
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : `JSON.stringify` fait l'inverse.
+2. **c** : en JSON, les clés et les textes prennent des guillemets doubles.
+3. **a** : c'est une `SyntaxError`.
+4. **b** : cela évite d'exécuter du code injecté dans les données.
+
+</details>
