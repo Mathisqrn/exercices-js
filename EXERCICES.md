@@ -356,3 +356,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : ouverte en double-clic (`file://`), la page n'a pas le droit de charger les autres fichiers.
 
 </details>
+
+## 15 - readyState et status (20 min)
+
+**Consigne**
+
+1. Ouvre `15-readystate-status/index.html` avec Live Server, ouvre la console (F12), lance la page et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : provoque un statut 404, puis vérifie l'état et le statut avant de lire la réponse.
+3. ÉTAPE 3 : complète `nomEtat`, `messageStatut` et `verifier`. La ligne rouge de la console pour `absent.txt` est normale.
+
+**Critère de réussite** : chaque `console.log` de la zone « À toi » affiche la valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Que signifie `readyState === 4` ?
+   - a) la requête a réussi
+   - b) la requête est terminée
+   - c) la requête est ouverte
+2. Quel statut indique que la page n'existe pas ?
+   - a) 200
+   - b) 500
+   - c) 404
+3. Que signale un statut 500 ?
+   - a) une erreur du serveur
+   - b) une page introuvable
+   - c) un succès
+4. Quelle condition faut-il avant d'utiliser la réponse ?
+   - a) readyState === 1
+   - b) readyState === 4 et status === 200
+   - c) status === 4
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : terminée ne veut pas dire réussie : il faut aussi regarder `status`.
+2. **c** : les statuts 4xx signalent une erreur dans la demande.
+3. **a** : les statuts 5xx viennent d'un problème côté serveur.
+4. **b** : la requête doit être terminée et réussie.
+
+</details>
